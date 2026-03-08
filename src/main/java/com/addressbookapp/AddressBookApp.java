@@ -8,6 +8,7 @@ public class AddressBookApp {
 
 	public static void main(String[] args) {
 		SpringApplication.run(AddressBookApp.class, args);
+
 	}
 
 }
