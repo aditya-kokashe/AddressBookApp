@@ -1,13 +1,13 @@
 [
   {
     "id": 0,
-    "firstName": "Regan",
-    "lastName": "Mona",
-    "address": "USA",
-    "city": "NYC",
-    "state": "NYC",
-    "zip": "10001",
-    "phoneNumber": "4565123245",
-    "email": "mona@gmail.com"
+    "firstName": "Blind",
+    "lastName": "Drown",
+    "address": "bhopal",
+    "city": "bhopal",
+    "state": "MP",
+    "zip": "460001",
+    "phoneNumber": "4567891234",
+    "email": "blind@gmail.com"
   }
 ]
