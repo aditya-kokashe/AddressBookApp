@@ -1,13 +1,13 @@
 [
   {
     "id": 0,
-    "firstName": "India",
-    "lastName": "Hemsworth",
+    "firstName": "Julian",
+    "lastName": "Raj",
     "address": "Mumbai",
     "city": "Mumbai",
     "state": "MH",
-    "zip": "460001",
-    "phoneNumber": "4567891234",
-    "email": "indaihms@gmail.com"
+    "zip": "520001",
+    "phoneNumber": "1234567891",
+    "email": "julian@gmail.com"
   }
 ]
