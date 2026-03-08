@@ -1,13 +1,13 @@
 [
   {
     "id": 0,
-    "firstName": "Blind",
-    "lastName": "Drown",
-    "address": "bhopal",
-    "city": "bhopal",
-    "state": "MP",
+    "firstName": "India",
+    "lastName": "Hemsworth",
+    "address": "Mumbai",
+    "city": "Mumbai",
+    "state": "MH",
     "zip": "460001",
     "phoneNumber": "4567891234",
-    "email": "blind@gmail.com"
+    "email": "indaihms@gmail.com"
   }
 ]
