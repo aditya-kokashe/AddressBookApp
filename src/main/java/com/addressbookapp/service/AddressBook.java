@@ -37,24 +37,7 @@ public class AddressBook {
         return null;
     }
 
-    // Update details of a Person
-    // But if you want stronger design, -> use: (first name + last name)
-    // That avoids duplicate-name problems.
-    
-//    public boolean editContactByFirstName(String firstName, Contact updatedContact) {
-//        for(int i=0; i<contactList.size(); i++) {
-//            Contact existingContact = contactList.get(i);
-//
-//            if(existingContact.getFirstName().equalsIgnoreCase(firstName)) {
-//                contactList.set(i, updatedContact);
-//                return true;
-//            }
-//        }
-//        return false;
-//    }
-    
-// Or, Instead of replacing the object fully, you can update the same object’s fields.
-    public boolean editContactByFirstName(String firstName, 
+   public boolean editContactByFirstName(String firstName, 
     		String newLastName,
             String newAddress,
             String newCity,
@@ -76,5 +59,17 @@ public class AddressBook {
     		}
     	}
     	return false;
+    }
+    
+    // Delete the records of a person by their FirstName
+    public boolean deleteContactByFirstName(String firstName) {
+        for(int i=0; i<contactList.size(); i++) {
+            Contact contact = contactList.get(i);
+            if(contact.getFirstName().equalsIgnoreCase(firstName)) {
+                contactList.remove(i);
+                return true;
+            }
+        }
+        return false;
     }
 }
